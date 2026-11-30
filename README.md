@@ -25,6 +25,7 @@ Prototipagem de uma **Mini Escavadeira Didática** controlada por microcontrolad
 * `mini_escavadeira_cpn.cpn`: Modelo da **Rede de Petri Colorida — CPN (Etapa 2)** desenvolvido e simulado no CPN Tools 4.0.1, contendo 6 lugares, 4 transições, 3 *colorsets* (`DISTANCIA`, `COMANDO`, `ESTADO_ATUADORES`), 3 variáveis (`d`, `cmd`, `angulos`) e 2 funções ML (`validarColeta` e `calcularPostura`).
 * `relatorio_tecnico_petri.md`: Documentação técnica completa das duas etapas.
 
+link do Wokwi: https://wokwi.com/projects/481680687259156481
 ---
 
 ## Como Executar
