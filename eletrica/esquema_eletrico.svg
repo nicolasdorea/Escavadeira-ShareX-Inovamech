@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 24 1290 732" role="img" aria-label="Esquema elétrico: bateria LiPo 2S, fusível e chave; o ESP32 recebe a bateria direto no VIN e o XL4015 (5 V) alimenta só a placa PCA9685 e os servos; a PCA9685 comanda oito servos SG90 por I2C; medida da bateria no GPIO 34" font-family="Barlow,Arial,sans-serif" color="#1b2530" width="1935" height="1098"><rect x="40" y="24" width="1290" height="732" fill="#fff"/><polyline points="60,720 1320,720" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="64" y="742" text-anchor="start" font-size="13" font-weight="700" fill="currentColor">GND comum: bateria, conversor, ESP32, PCA9685 e servos</text>
+<polyline points="530,60 1270,60" fill="none" stroke="#d23f36" stroke-width="2"/>
+<text x="850" y="48" text-anchor="middle" font-size="15" font-weight="700" fill="#d23f36">+5 V  (só servos)</text>
+<polyline points="90,330 90,140 115,140" fill="none" stroke="#c47a00" stroke-width="2"/>
+<rect x="115" y="132" width="50" height="16" fill="none" stroke="currentColor" stroke-width="2"/>
+<polyline points="115,140 165,140" fill="none" stroke="#c47a00" stroke-width="2"/>
+<text x="140" y="122" text-anchor="middle" font-size="13" font-weight="400" fill="currentColor">F1 5 A</text>
+<polyline points="165,140 205,140" fill="none" stroke="#c47a00" stroke-width="2"/>
+<circle cx="205" cy="140" r="4" fill="#c47a00"/>
+<polyline points="205,140 246,120" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="250" cy="140" r="4" fill="#c47a00"/>
+<text x="228" y="108" text-anchor="middle" font-size="13" font-weight="400" fill="currentColor">S1 chave</text>
+<polyline points="250,140 370,140" fill="none" stroke="#c47a00" stroke-width="2"/>
+<text x="262" y="162" text-anchor="start" font-size="13" font-weight="700" fill="#c47a00">7,4 V</text>
+<polyline points="66,330 114,330" fill="none" stroke="currentColor" stroke-width="2"/>
+<line x1="78" y1="346" x2="102" y2="346" stroke="currentColor" stroke-width="6"/>
+<polyline points="66,390 114,390" fill="none" stroke="currentColor" stroke-width="2"/>
+<line x1="78" y1="406" x2="102" y2="406" stroke="currentColor" stroke-width="6"/>
+<polyline points="90,346 90,390" fill="none" stroke="currentColor" stroke-width="2"/>
+<polyline points="90,406 90,720" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="90" cy="720" r="4" fill="currentColor"/>
+<text x="124" y="335" text-anchor="start" font-size="16" font-weight="700" fill="currentColor">+</text>
+<text x="124" y="372" text-anchor="start" font-size="13" font-weight="700" fill="currentColor">BT1</text>
+<text x="124" y="392" text-anchor="start" font-size="13" font-weight="400" fill="currentColor">LiPo 2S</text>
+<text x="124" y="409" text-anchor="start" font-size="13" font-weight="400" fill="currentColor">1300 mAh</text>
+<rect x="370" y="110" width="130" height="105" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="435" y="158" text-anchor="middle" font-size="15" font-weight="700" fill="currentColor">XL4015</text>
+<text x="435" y="177" text-anchor="middle" font-size="13" font-weight="400" fill="currentColor">ajustar 5,0 V</text>
+<text x="376" y="135" text-anchor="start" font-size="11" font-weight="400" fill="currentColor">IN+</text>
+<text x="376" y="200" text-anchor="start" font-size="11" font-weight="400" fill="currentColor">IN−</text>
+<text x="494" y="135" text-anchor="end" font-size="11" font-weight="400" fill="currentColor">OUT+</text>
+<text x="494" y="200" text-anchor="end" font-size="11" font-weight="400" fill="currentColor">OUT−</text>
+<polyline points="500,140 530,140 530,60" fill="none" stroke="#d23f36" stroke-width="2"/>
+<polyline points="370,190 350,190 350,720" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="350" cy="720" r="4" fill="currentColor"/>
+<polyline points="500,190 515,190 515,232 350,232" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="350" cy="232" r="4" fill="currentColor"/>
+<circle cx="310" cy="140" r="4" fill="#c47a00"/>
+<polyline points="310,140 310,290" fill="none" stroke="#c47a00" stroke-width="2"/>
+<rect x="302" y="290" width="16" height="60" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="296" y="317" text-anchor="end" font-size="13" font-weight="700" fill="currentColor">R1</text>
+<text x="296" y="334" text-anchor="end" font-size="13" font-weight="400" fill="currentColor">100 kΩ</text>
+<polyline points="310,350 310,440" fill="none" stroke="#2f7fd6" stroke-width="2"/>
+<rect x="302" y="440" width="16" height="60" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="296" y="467" text-anchor="end" font-size="13" font-weight="700" fill="currentColor">R2</text>
+<text x="296" y="484" text-anchor="end" font-size="13" font-weight="400" fill="currentColor">47 kΩ</text>
+<polyline points="310,500 310,720" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="310" cy="720" r="4" fill="currentColor"/>
+<circle cx="310" cy="400" r="4" fill="#2f7fd6"/>
+<polyline points="310,400 210,400 210,465" fill="none" stroke="#2f7fd6" stroke-width="2"/>
+<polyline points="194,465 226,465" fill="none" stroke="currentColor" stroke-width="2"/>
+<polyline points="194,475 226,475" fill="none" stroke="currentColor" stroke-width="2"/>
+<polyline points="210,475 210,720" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="210" cy="720" r="4" fill="currentColor"/>
+<text x="186" y="467" text-anchor="end" font-size="13" font-weight="700" fill="currentColor">C2</text>
+<text x="186" y="484" text-anchor="end" font-size="13" font-weight="400" fill="currentColor">100 nF</text>
+<circle cx="570" cy="60" r="4" fill="#d23f36"/>
+<polyline points="570,60 570,500" fill="none" stroke="#d23f36" stroke-width="2"/>
+<polyline points="554,500 586,500" fill="none" stroke="currentColor" stroke-width="2"/>
+<polyline points="554,510 586,510" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="548" y="495" text-anchor="middle" font-size="15" font-weight="700" fill="currentColor">+</text>
+<polyline points="570,510 570,720" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="570" cy="720" r="4" fill="currentColor"/>
+<text x="546" y="548" text-anchor="end" font-size="13" font-weight="700" fill="currentColor">C1</text>
+<text x="546" y="565" text-anchor="end" font-size="13" font-weight="400" fill="currentColor">1000 µF</text>
+<text x="546" y="582" text-anchor="end" font-size="13" font-weight="400" fill="currentColor">10 V</text>
+<rect x="640" y="220" width="170" height="420" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="725" y="420" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">ESP32</text>
+<text x="725" y="442" text-anchor="middle" font-size="13" font-weight="400" fill="currentColor">DevKit V1</text>
+<text x="725" y="460" text-anchor="middle" font-size="13" font-weight="400" fill="currentColor">30 pinos</text>
+<text x="648" y="285" text-anchor="start" font-size="13" font-weight="400" fill="currentColor">VIN</text>
+<text x="648" y="345" text-anchor="start" font-size="13" font-weight="400" fill="currentColor">GND</text>
+<text x="648" y="405" text-anchor="start" font-size="13" font-weight="400" fill="currentColor">D34</text>
+<circle cx="330" cy="140" r="4" fill="#c47a00"/>
+<polyline points="330,140 330,90 615,90 615,280 640,280" fill="none" stroke="#c47a00" stroke-width="2"/>
+<text x="430" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="#c47a00">VIN direto da bateria</text>
+<polyline points="640,340 592,340 592,720" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="592" cy="720" r="4" fill="currentColor"/>
+<polyline points="310,400 640,400" fill="none" stroke="#2f7fd6" stroke-width="2"/>
+<text x="420" y="392" text-anchor="middle" font-size="12" font-weight="400" fill="#2f7fd6">medida da bateria</text>
+<text x="802" y="305" text-anchor="end" font-size="13" font-weight="400" fill="currentColor">D21 SDA</text>
+<text x="802" y="345" text-anchor="end" font-size="13" font-weight="400" fill="currentColor">D22 SCL</text>
+<text x="802" y="425" text-anchor="end" font-size="13" font-weight="400" fill="currentColor">3V3</text>
+<rect x="870" y="220" width="140" height="420" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="878" y="250" text-anchor="start" font-size="15" font-weight="700" fill="currentColor">PCA9685</text>
+<text x="878" y="268" text-anchor="start" font-size="12" font-weight="400" fill="currentColor">I2C 0x40</text>
+<text x="878" y="305" text-anchor="start" font-size="12" font-weight="400" fill="currentColor">SDA</text>
+<text x="878" y="345" text-anchor="start" font-size="12" font-weight="400" fill="currentColor">SCL</text>
+<text x="878" y="425" text-anchor="start" font-size="12" font-weight="400" fill="currentColor">VCC</text>
+<text x="878" y="505" text-anchor="start" font-size="12" font-weight="400" fill="currentColor">OE</text>
+<text x="878" y="545" text-anchor="start" font-size="12" font-weight="400" fill="currentColor">GND</text>
+<polyline points="810,300 870,300" fill="none" stroke="#2f7fd6" stroke-width="2"/>
+<polyline points="810,340 870,340" fill="none" stroke="#2f7fd6" stroke-width="2"/>
+<text x="840" y="292" text-anchor="middle" font-size="11" font-weight="400" fill="#2f7fd6">SDA</text>
+<text x="840" y="332" text-anchor="middle" font-size="11" font-weight="400" fill="#2f7fd6">SCL</text>
+<polyline points="810,420 870,420" fill="none" stroke="#d23f36" stroke-width="2"/>
+<text x="840" y="412" text-anchor="middle" font-size="11" font-weight="400" fill="#d23f36">3,3 V</text>
+<polyline points="870,500 845,500 845,720" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="845" cy="720" r="4" fill="currentColor"/>
+<polyline points="870,540 845,540" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="845" cy="540" r="4" fill="currentColor"/>
+<circle cx="940" cy="60" r="4" fill="#d23f36"/>
+<polyline points="940,60 940,220" fill="none" stroke="#d23f36" stroke-width="2"/>
+<text x="948" y="210" text-anchor="start" font-size="12" font-weight="400" fill="#d23f36">V+ (borne)</text>
+<text x="1002" y="255" text-anchor="end" font-size="12" font-weight="400" fill="currentColor">PWM0</text>
+<polyline points="1010,250 1060,250" fill="none" stroke="#2f7fd6" stroke-width="2"/>
+<rect x="1060" y="230" width="165" height="40" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="1070" y="247" text-anchor="start" font-size="13" font-weight="700" fill="currentColor">M1</text>
+<text x="1096" y="247" text-anchor="start" font-size="13" font-weight="400" fill="currentColor">Giro</text>
+<text x="1070" y="264" text-anchor="start" font-size="12" font-weight="400" fill="currentColor">SG90 de 180°</text>
+<polyline points="1225,241 1270,241" fill="none" stroke="#d23f36" stroke-width="2"/>
+<circle cx="1270" cy="241" r="4" fill="#d23f36"/>
+<polyline points="1225,259 1300,259" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="1300" cy="259" r="4" fill="currentColor"/>
+<text x="1002" y="305" text-anchor="end" font-size="12" font-weight="400" fill="currentColor">PWM1</text>
+<polyline points="1010,300 1060,300" fill="none" stroke="#2f7fd6" stroke-width="2"/>
+<rect x="1060" y="280" width="165" height="40" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="1070" y="297" text-anchor="start" font-size="13" font-weight="700" fill="currentColor">M2</text>
+<text x="1096" y="297" text-anchor="start" font-size="13" font-weight="400" fill="currentColor">Lança</text>
+<text x="1070" y="314" text-anchor="start" font-size="12" font-weight="400" fill="currentColor">SG90 de 180°</text>
+<polyline points="1225,291 1270,291" fill="none" stroke="#d23f36" stroke-width="2"/>
+<circle cx="1270" cy="291" r="4" fill="#d23f36"/>
+<polyline points="1225,309 1300,309" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="1300" cy="309" r="4" fill="currentColor"/>
+<text x="1002" y="355" text-anchor="end" font-size="12" font-weight="400" fill="currentColor">PWM2</text>
+<polyline points="1010,350 1060,350" fill="none" stroke="#2f7fd6" stroke-width="2"/>
+<rect x="1060" y="330" width="165" height="40" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="1070" y="347" text-anchor="start" font-size="13" font-weight="700" fill="currentColor">M3</text>
+<text x="1096" y="347" text-anchor="start" font-size="13" font-weight="400" fill="currentColor">Braço</text>
+<text x="1070" y="364" text-anchor="start" font-size="12" font-weight="400" fill="currentColor">SG90 de 180°</text>
+<polyline points="1225,341 1270,341" fill="none" stroke="#d23f36" stroke-width="2"/>
+<circle cx="1270" cy="341" r="4" fill="#d23f36"/>
+<polyline points="1225,359 1300,359" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="1300" cy="359" r="4" fill="currentColor"/>
+<text x="1002" y="405" text-anchor="end" font-size="12" font-weight="400" fill="currentColor">PWM3</text>
+<polyline points="1010,400 1060,400" fill="none" stroke="#2f7fd6" stroke-width="2"/>
+<rect x="1060" y="380" width="165" height="40" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="1070" y="397" text-anchor="start" font-size="13" font-weight="700" fill="currentColor">M4</text>
+<text x="1096" y="397" text-anchor="start" font-size="13" font-weight="400" fill="currentColor">Caçamba</text>
+<text x="1070" y="414" text-anchor="start" font-size="12" font-weight="400" fill="currentColor">SG90 de 180°</text>
+<polyline points="1225,391 1270,391" fill="none" stroke="#d23f36" stroke-width="2"/>
+<circle cx="1270" cy="391" r="4" fill="#d23f36"/>
+<polyline points="1225,409 1300,409" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="1300" cy="409" r="4" fill="currentColor"/>
+<text x="1002" y="455" text-anchor="end" font-size="12" font-weight="400" fill="currentColor">PWM4</text>
+<polyline points="1010,450 1060,450" fill="none" stroke="#2f7fd6" stroke-width="2"/>
+<rect x="1060" y="430" width="165" height="40" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="1070" y="447" text-anchor="start" font-size="13" font-weight="700" fill="currentColor">M5</text>
+<text x="1096" y="447" text-anchor="start" font-size="13" font-weight="400" fill="currentColor">Roda frente esq.</text>
+<text x="1070" y="464" text-anchor="start" font-size="12" font-weight="400" fill="currentColor">SG90 de 360°</text>
+<polyline points="1225,441 1270,441" fill="none" stroke="#d23f36" stroke-width="2"/>
+<circle cx="1270" cy="441" r="4" fill="#d23f36"/>
+<polyline points="1225,459 1300,459" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="1300" cy="459" r="4" fill="currentColor"/>
+<text x="1002" y="505" text-anchor="end" font-size="12" font-weight="400" fill="currentColor">PWM5</text>
+<polyline points="1010,500 1060,500" fill="none" stroke="#2f7fd6" stroke-width="2"/>
+<rect x="1060" y="480" width="165" height="40" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="1070" y="497" text-anchor="start" font-size="13" font-weight="700" fill="currentColor">M6</text>
+<text x="1096" y="497" text-anchor="start" font-size="13" font-weight="400" fill="currentColor">Roda frente dir.</text>
+<text x="1070" y="514" text-anchor="start" font-size="12" font-weight="400" fill="currentColor">SG90 de 360°</text>
+<polyline points="1225,491 1270,491" fill="none" stroke="#d23f36" stroke-width="2"/>
+<circle cx="1270" cy="491" r="4" fill="#d23f36"/>
+<polyline points="1225,509 1300,509" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="1300" cy="509" r="4" fill="currentColor"/>
+<text x="1002" y="555" text-anchor="end" font-size="12" font-weight="400" fill="currentColor">PWM6</text>
+<polyline points="1010,550 1060,550" fill="none" stroke="#2f7fd6" stroke-width="2"/>
+<rect x="1060" y="530" width="165" height="40" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="1070" y="547" text-anchor="start" font-size="13" font-weight="700" fill="currentColor">M7</text>
+<text x="1096" y="547" text-anchor="start" font-size="13" font-weight="400" fill="currentColor">Roda trás esq.</text>
+<text x="1070" y="564" text-anchor="start" font-size="12" font-weight="400" fill="currentColor">SG90 de 360°</text>
+<polyline points="1225,541 1270,541" fill="none" stroke="#d23f36" stroke-width="2"/>
+<circle cx="1270" cy="541" r="4" fill="#d23f36"/>
+<polyline points="1225,559 1300,559" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="1300" cy="559" r="4" fill="currentColor"/>
+<text x="1002" y="605" text-anchor="end" font-size="12" font-weight="400" fill="currentColor">PWM7</text>
+<polyline points="1010,600 1060,600" fill="none" stroke="#2f7fd6" stroke-width="2"/>
+<rect x="1060" y="580" width="165" height="40" fill="none" stroke="currentColor" stroke-width="2"/>
+<text x="1070" y="597" text-anchor="start" font-size="13" font-weight="700" fill="currentColor">M8</text>
+<text x="1096" y="597" text-anchor="start" font-size="13" font-weight="400" fill="currentColor">Roda trás dir.</text>
+<text x="1070" y="614" text-anchor="start" font-size="12" font-weight="400" fill="currentColor">SG90 de 360°</text>
+<polyline points="1225,591 1270,591" fill="none" stroke="#d23f36" stroke-width="2"/>
+<circle cx="1270" cy="591" r="4" fill="#d23f36"/>
+<polyline points="1225,609 1300,609" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="1300" cy="609" r="4" fill="currentColor"/>
+<polyline points="1270,60 1270,591" fill="none" stroke="#d23f36" stroke-width="2"/>
+<polyline points="1300,259 1300,720" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="1300" cy="720" r="4" fill="currentColor"/></svg>

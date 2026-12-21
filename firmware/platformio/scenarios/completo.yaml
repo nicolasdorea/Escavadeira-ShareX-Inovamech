@@ -1,0 +1,33 @@
+name: Escavadeira - teste completo
+version: 1
+author: Escavadeira
+steps:
+  - wait-serial: 'PRONTO'
+  - write-serial: "H\n"
+  - wait-serial: 'I,ESCAV,1.0.0,Escavadeira,6'
+  - write-serial: "A,0,-200,-350,-200\n"
+  - wait-serial: 'Z,DESARMADA'
+  - write-serial: "U\n"
+  - wait-serial: 'K,U'
+  - delay: 1500ms
+  - take-screenshot: {part-id: lanca, save-to: "../shots/lanca_transporte.png"}
+  - delay: 100ms
+  - write-serial: "A,450,-200,-350,-200\n"
+  - wait-serial: 'K,A'
+  - delay: 2500ms
+  - take-screenshot: {part-id: giro, save-to: "../shots/giro_45.png"}
+  - take-screenshot: {part-id: lanca, save-to: "../shots/lanca_m20.png"}
+  - write-serial: "P,vivo\n"
+  - wait-serial: 'O,vivo'
+  - write-serial: "A,0,-850,0,900\n"
+  - wait-serial: 'Z,BLOQ,lanca'
+  - write-serial: "D,100,0\n"
+  - delay: 400ms
+  - take-screenshot: {part-id: rodaFE, save-to: "../shots/roda_frente.png"}
+  - wait-serial: 'Z,LINK'
+  - delay: 200ms
+  - take-screenshot: {part-id: rodaFE, save-to: "../shots/roda_parada.png"}
+  - write-serial: "S\n"
+  - wait-serial: 'Z,PARADA'
+  - set-control: {part-id: bateria, name: position, value: 0.45}
+  - wait-serial: 'Z,BATERIA'

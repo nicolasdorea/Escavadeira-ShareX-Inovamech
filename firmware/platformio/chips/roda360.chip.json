@@ -1,0 +1,7 @@
+{
+  "name": "Roda 360",
+  "author": "Escavadeira",
+  "pins": ["SIG", "VCC", "GND"],
+  "display": { "width": 80, "height": 80 },
+  "controls": []
+}

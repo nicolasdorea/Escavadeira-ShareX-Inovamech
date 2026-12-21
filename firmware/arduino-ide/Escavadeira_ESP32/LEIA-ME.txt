@@ -1,0 +1,38 @@
+PROJETO ARDUINO IDE - ESP32 DevKit V1 + PCA9685
+
+ARQUIVOS
+- Escavadeira_ESP32.ino: arquivo principal (setup/loop e BLE/Serial)
+- esp_hal.h: camada de hardware PCA9685, bateria e armazenamento
+- Demais .h: lógica original do projeto EscavCore
+
+COMO ABRIR
+1. Instale o suporte ESP32 da Espressif na Arduino IDE.
+2. Instale a biblioteca NimBLE-Arduino (versão 1.4.x ou compatível) pelo Gerenciador de Bibliotecas.
+3. Mantenha TODOS os arquivos desta pasta juntos.
+4. Abra Escavadeira_ESP32.ino na Arduino IDE.
+5. Selecione a placa "DOIT ESP32 DEVKIT V1" e a porta correta.
+6. Compile antes de gravar.
+
+OBSERVAÇÕES
+- O código foi convertido de estrutura PlatformIO para sketch Arduino mantendo os módulos e a lógica originais.
+- Não é um arquivo único: o Arduino IDE aceita arquivos .h auxiliares na mesma pasta do .ino.
+- Não alterei a lógica de movimento nem os canais PWM nesta conversão.
+- Dependência BLE: NimBLE-Arduino. Para compilar sem BLE (ex.: simulação Wokwi), adicione a macro SEM_BLE=1 nas opções de compilação; a configuração exata depende do ambiente.
+- PCA9685: SDA GPIO 21, SCL GPIO 22, endereço 0x40.
+
+
+ALTERACAO DE DIAGNOSTICO - ANTICOLISAO DESATIVADA
+A verificacao geometrica de colisao foi retirada do caminho de movimento e
+de validacao de presets. A configuracao antiga "guarda" e aceita por
+compatibilidade, mas permanece forcada em 0, inclusive apos carregar NVS.
+Continuam ativos os limites angulares individuais, limites de velocidade e
+aceleracao. Isso NAO garante ausencia de colisao fisica: opere em baixa
+velocidade, com area livre, supervisao e parada de emergencia acessivel.
+A desativacao da anticolisao nao corrige falhas eletricas, alimentacao,
+enderecamento I2C ou defeitos dos servos/PCA9685.
+
+
+ECONOMIA DE ENERGIA (20/12/2026)
+- Rodas paradas ficam sem pulso: o servo 360 desliga em vez de ficar corrigindo o ponto neutro.
+- Telemetria a 10 Hz so em movimento; 4 Hz com a maquina parada.
+- CPU do ESP32 a 80 MHz (antes 240 MHz).

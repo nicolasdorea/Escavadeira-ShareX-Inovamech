@@ -1,0 +1,472 @@
+{
+ "version": 1,
+ "author": "Escavadeira",
+ "editor": "wokwi",
+ "parts": [
+  {
+   "type": "wokwi-esp32-devkit-v1",
+   "id": "esp",
+   "top": 0,
+   "left": 0,
+   "attrs": {}
+  },
+  {
+   "type": "chip-pca9685",
+   "id": "pca",
+   "top": -40,
+   "left": 190,
+   "attrs": {}
+  },
+  {
+   "type": "wokwi-text",
+   "id": "t_pca",
+   "top": -70,
+   "left": 190,
+   "attrs": {
+    "text": "PCA9685 (I2C 0x40)"
+   }
+  },
+  {
+   "type": "wokwi-servo",
+   "id": "giro",
+   "top": -250,
+   "left": 420,
+   "attrs": {
+    "horn": "double",
+    "hornColor": "#f5b301"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "t_giro",
+   "top": -262,
+   "left": 430,
+   "attrs": {
+    "text": "giro (canal 0)"
+   }
+  },
+  {
+   "type": "wokwi-servo",
+   "id": "lanca",
+   "top": -135,
+   "left": 420,
+   "attrs": {
+    "horn": "single",
+    "hornColor": "#f5b301"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "t_lanca",
+   "top": -147,
+   "left": 430,
+   "attrs": {
+    "text": "lanca (canal 1)"
+   }
+  },
+  {
+   "type": "wokwi-servo",
+   "id": "braco",
+   "top": -20,
+   "left": 420,
+   "attrs": {
+    "horn": "single",
+    "hornColor": "#f5b301"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "t_braco",
+   "top": -32,
+   "left": 430,
+   "attrs": {
+    "text": "braco (canal 2)"
+   }
+  },
+  {
+   "type": "wokwi-servo",
+   "id": "cacamba",
+   "top": 95,
+   "left": 420,
+   "attrs": {
+    "horn": "single",
+    "hornColor": "#f5b301"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "t_cacamba",
+   "top": 83,
+   "left": 430,
+   "attrs": {
+    "text": "cacamba (canal 3)"
+   }
+  },
+  {
+   "type": "wokwi-servo",
+   "id": "rodaFE",
+   "top": -250,
+   "left": -330,
+   "attrs": {
+    "horn": "double",
+    "hornColor": "#1e64c8"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "t_rodaFE",
+   "top": -262,
+   "left": -320,
+   "attrs": {
+    "text": "rodaFE (canal 4, 360: meio = parada)"
+   }
+  },
+  {
+   "type": "wokwi-servo",
+   "id": "rodaFD",
+   "top": -135,
+   "left": -330,
+   "attrs": {
+    "horn": "double",
+    "hornColor": "#1e64c8"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "t_rodaFD",
+   "top": -147,
+   "left": -320,
+   "attrs": {
+    "text": "rodaFD (canal 5, 360: meio = parada)"
+   }
+  },
+  {
+   "type": "wokwi-servo",
+   "id": "rodaTE",
+   "top": -20,
+   "left": -330,
+   "attrs": {
+    "horn": "double",
+    "hornColor": "#1e64c8"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "t_rodaTE",
+   "top": -32,
+   "left": -320,
+   "attrs": {
+    "text": "rodaTE (canal 6, 360: meio = parada)"
+   }
+  },
+  {
+   "type": "wokwi-servo",
+   "id": "rodaTD",
+   "top": 95,
+   "left": -330,
+   "attrs": {
+    "horn": "double",
+    "hornColor": "#1e64c8"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "t_rodaTD",
+   "top": 83,
+   "left": -320,
+   "attrs": {
+    "text": "rodaTD (canal 7, 360: meio = parada)"
+   }
+  },
+  {
+   "type": "wokwi-slide-potentiometer",
+   "id": "bateria",
+   "top": 260,
+   "left": 60,
+   "attrs": {
+    "travelLength": "30",
+    "value": "788"
+   }
+  },
+  {
+   "type": "wokwi-text",
+   "id": "t_bat",
+   "top": 240,
+   "left": 70,
+   "attrs": {
+    "text": "bateria (no real: divisor 100k/47k)"
+   }
+  }
+ ],
+ "connections": [
+  [
+   "esp:TX0",
+   "$serialMonitor:RX",
+   "",
+   []
+  ],
+  [
+   "esp:RX0",
+   "$serialMonitor:TX",
+   "",
+   []
+  ],
+  [
+   "pca:SDA",
+   "esp:D21",
+   "green",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "pca:SCL",
+   "esp:D22",
+   "purple",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "pca:VCC",
+   "esp:3V3",
+   "red",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "pca:GND",
+   "esp:GND.1",
+   "black",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "pca:OE",
+   "esp:GND.1",
+   "black",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "giro:PWM",
+   "pca:PWM0",
+   "orange",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "giro:V+",
+   "esp:VIN",
+   "red",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "giro:GND",
+   "esp:GND.1",
+   "black",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "lanca:PWM",
+   "pca:PWM1",
+   "gold",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "lanca:V+",
+   "esp:VIN",
+   "red",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "lanca:GND",
+   "esp:GND.1",
+   "black",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "braco:PWM",
+   "pca:PWM2",
+   "yellow",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "braco:V+",
+   "esp:VIN",
+   "red",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "braco:GND",
+   "esp:GND.1",
+   "black",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "cacamba:PWM",
+   "pca:PWM3",
+   "white",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "cacamba:V+",
+   "esp:VIN",
+   "red",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "cacamba:GND",
+   "esp:GND.1",
+   "black",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "rodaFE:PWM",
+   "pca:PWM4",
+   "cyan",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "rodaFE:V+",
+   "esp:VIN",
+   "red",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "rodaFE:GND",
+   "esp:GND.2",
+   "black",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "rodaFD:PWM",
+   "pca:PWM5",
+   "blue",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "rodaFD:V+",
+   "esp:VIN",
+   "red",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "rodaFD:GND",
+   "esp:GND.2",
+   "black",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "rodaTE:PWM",
+   "pca:PWM6",
+   "violet",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "rodaTE:V+",
+   "esp:VIN",
+   "red",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "rodaTE:GND",
+   "esp:GND.2",
+   "black",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "rodaTD:PWM",
+   "pca:PWM7",
+   "magenta",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "rodaTD:V+",
+   "esp:VIN",
+   "red",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "rodaTD:GND",
+   "esp:GND.2",
+   "black",
+   [
+    "h0"
+   ]
+  ],
+  [
+   "bateria:SIG",
+   "esp:D34",
+   "gray",
+   [
+    "v0"
+   ]
+  ],
+  [
+   "bateria:VCC",
+   "esp:3V3",
+   "red",
+   [
+    "v0"
+   ]
+  ],
+  [
+   "bateria:GND",
+   "esp:GND.1",
+   "black",
+   [
+    "v0"
+   ]
+  ]
+ ],
+ "dependencies": {}
+}

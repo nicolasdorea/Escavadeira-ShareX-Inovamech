@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Escavadeira" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#1B1F24</item>
+        <item name="android:statusBarColor">#1B1F24</item>
+        <item name="android:navigationBarColor">#1B1F24</item>
+        <item name="android:windowLayoutInDisplayCutoutMode" xmlns:tools="http://schemas.android.com/tools" tools:targetApi="27">shortEdges</item>
+    </style>
+</resources>
