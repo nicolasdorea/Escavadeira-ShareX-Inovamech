@@ -83,6 +83,9 @@ Instale `app-android/Escavadeira shareX.apk` no celular, ligue o Bluetooth e pro
 
 ## Redes de Petri
 A Rede de Petri representa a lógica de funcionamento da mini-escavadeira, demonstrando seus estados, transições e condições de execução.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nicolasdorea/Escavadeira-ShareX-Inovamech/main/docs/imagens/rede%20de%20petris%20escavadeira.png" width="700">
+</p>
 
 ## Situação atual (testes no hardware)
 
