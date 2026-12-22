@@ -44,9 +44,8 @@ O repositório reúne os arquivos de desenvolvimento do projeto, incluindo firmw
 │   ├── stl_montagem/                    # peças na posição de montagem
 │   └── versoes_anteriores/              # versão com MG90S e versão sem fiação
 ├── petri/                               # Redes de Petri: P/T (HP SIM), CPN (CPN Tools) e simulação em Python
-├── docs/                                # manual de montagem, relatório final e imagens
-├── ferramentas/                         # ponte serial pela rede (ponte.ps1 / ponte_serial.py)
-└── legado/                              # arquivos antigos mantidos para referência
+├── docs/                                # imagens do projeto
+├── Documentação/                        # Relatório final, manual de montagem e apresentação final 
 ```
 
 ---
@@ -81,26 +80,21 @@ Os servos recebem energia **só** pelo borne verde **V+** da PCA9685, vinda do r
 
 ### Gravar o firmware
 * **Arduino IDE:** abra `firmware/arduino-ide/Escavadeira_ESP32/Escavadeira_ESP32.ino`. Instale o suporte ESP32 e a biblioteca **NimBLE-Arduino 1.4.x**. Placa: **DOIT ESP32 DEVKIT V1**. Veja o `LEIA-ME.txt` da pasta.
-* **PlatformIO:** dentro de `firmware/platformio`, rode `pio run -e robo -t upload`.
-* **Sem compilar:** grave `firmware/bin/escavadeira_esp32.bin` no endereço `0x0` (ex.: `esptool.py write_flash 0x0 escavadeira_esp32.bin`).
 
 ### App
 Instale `app-android/Escavadeira shareX.apk` no celular, ligue o Bluetooth e procure por **Escavadeira**. Para controlar, arme a máquina no app.
 
 ### Simulação
-* **Wokwi (site):** https://wokwi.com/projects/481680687259156481. Para atualizar o projeto, cole os arquivos de `firmware/wokwi-web/`.
-* **Testes do núcleo (no PC):** dentro de `firmware/platformio/test/test_core`, rode `g++ -std=gnu++17 t_move.cpp t_proto.cpp -o t && ./t`.
+* **Wokwi (site):** https://wokwi.com/projects/482958035279148033.
 
 ### Redes de Petri
-A rede de petris funcional se encontra na pasta rede de petri
+A rede de petris está funcional e se encontra na pasta rede de petri
 ---
 
 ## Situação atual (testes no hardware)
 
 * O ESP32 se comunica com a PCA9685, os comandos chegam e as rodas funcionam bem, inclusive no chão.
 * **Sem o USB, o app mostra "Sem telemetria":** o ESP32 reinicia porque o regulador XL4015 precisa de pelo menos 8 V na entrada, e a bateria 2S fica entre 6,2 e 8,4 V. **Correção:** alimentar o VIN do ESP32 direto pela bateria, como no esquema.
-* **A lança, o braço e o giro (SG90) fazem força mas sobem devagar ou não sobem:** falta torque. Próximo passo: trocar por **MG90S** (mesmo tamanho; já existe uma versão do CAD em `cad/versoes_anteriores/MG90S`) e usar um UBEC 5 V / 5 A para os servos.
-* O divisor de tensão da bateria (GPIO 34) ainda não foi ligado; sem ele, o corte por bateria baixa não funciona.
 * Na versão Arduino IDE, a anticolisão geométrica está **desativada**, porque a geometria ainda não foi conferida na máquina real. Opere devagar e com a área livre.
 
 ### Economia de energia (firmware atual)
