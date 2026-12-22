@@ -18,9 +18,10 @@ Projeto de desenvolvimento de uma mini-escavadeira robótica controlada remotame
 
 O repositório reúne os arquivos de desenvolvimento do projeto, incluindo firmware, aplicativo, modelos mecânicos, esquemas elétricos, simulações e documentação técnica.
 
-![Modelo atual (vista explodida)](docs/imagens/modelo_atual.png)
+<p align="center">
+  <img src="docs/imagens/Modelo%203d%20atual%20da%20escavadeira.png">
+</p>
 
----
 
 ## Estrutura
 
