@@ -81,8 +81,8 @@ Instale `app-android/Escavadeira shareX.apk` no celular, ligue o Bluetooth e pro
 ### Simulação
 * **Wokwi (site):** https://wokwi.com/projects/482958035279148033.
 
-### Redes de Petri
-A rede de petris está funcional e se encontra na pasta rede de petri
+## Redes de Petri
+* A rede de petris está funcional e se encontra na pasta rede de petri
 ---
 
 ## Situação atual (testes no hardware)
