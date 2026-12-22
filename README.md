@@ -1,7 +1,9 @@
-# Mini Escavadeira Didática — ESP32 + PCA9685
+# Mini Escavadeira ShareX
+
 
 Projeto desenvolvido para a disciplina **Informática Aplicada**, Engenharia Civil, Universidade do Estado da Bahia (UNEB).
-**Docente:** Prof. Robson Marinho
+
+ **Docente:** Prof. Robson Marinho
 
 ## Equipe
 * **Nícolas da Silva Dórea**
@@ -10,16 +12,11 @@ Projeto desenvolvido para a disciplina **Informática Aplicada**, Engenharia Civ
 
 ---
 
-## O que tem aqui
+## Sobre o projeto
 
-Uma escavadeira de brinquedo impressa em 3D, controlada por um **ESP32** e por um **app Android via Bluetooth**:
+Projeto de desenvolvimento de uma mini-escavadeira robótica controlada remotamente por aplicativo Android, utilizando ESP32, servomotores e comunicação Bluetooth Low Energy (BLE).
 
-* **4 servos de posição:** giro da torre, lança, braço e caçamba
-* **4 servos de 360°:** rodas
-* **Placa PCA9685:** gera os 8 sinais de servo e recebe comandos do ESP32 pelo I2C
-* **Bateria LiPo 2S (7,4 V):** com medição de tensão e corte automático em 6,2 V
-
-O repositório também traz a **modelagem por Redes de Petri** (P/T e CPN), feita na primeira parte da disciplina.
+O repositório reúne os arquivos de desenvolvimento do projeto, incluindo firmware, aplicativo, modelos mecânicos, esquemas elétricos, simulações e documentação técnica.
 
 ![Modelo atual (vista explodida)](docs/imagens/modelo_atual.png)
 
@@ -87,15 +84,14 @@ Os servos recebem energia **só** pelo borne verde **V+** da PCA9685, vinda do r
 * **Sem compilar:** grave `firmware/bin/escavadeira_esp32.bin` no endereço `0x0` (ex.: `esptool.py write_flash 0x0 escavadeira_esp32.bin`).
 
 ### App
-Instale `app-android/release/Escavadeira.apk` no celular, ligue o Bluetooth e procure por **Escavadeira**. Para controlar, arme a máquina no app.
+Instale `app-android/Escavadeira shareX.apk` no celular, ligue o Bluetooth e procure por **Escavadeira**. Para controlar, arme a máquina no app.
 
 ### Simulação
 * **Wokwi (site):** https://wokwi.com/projects/481680687259156481. Para atualizar o projeto, cole os arquivos de `firmware/wokwi-web/`.
 * **Testes do núcleo (no PC):** dentro de `firmware/platformio/test/test_core`, rode `g++ -std=gnu++17 t_move.cpp t_proto.cpp -o t && ./t`.
 
 ### Redes de Petri
-Veja `petri/README.md`. Simulação matricial: `python petri/simulacao_petri_escavadeira.py`.
-
+A rede de petris funcional se encontra na pasta rede de petri
 ---
 
 ## Situação atual (testes no hardware)
