@@ -1,1 +1,0 @@
-{"name":"EscavCore","version":"1.0.0","description":"Nucleo portatil da escavadeira (sem dependencia de Arduino)","platforms":"*","frameworks":"*","build":{"srcDir":"src","includeDir":"src"}}
