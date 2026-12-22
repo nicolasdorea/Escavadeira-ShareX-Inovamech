@@ -82,8 +82,7 @@ Instale `app-android/Escavadeira shareX.apk` no celular, ligue o Bluetooth e pro
 * **Wokwi (site):** https://wokwi.com/projects/482958035279148033.
 
 ## Redes de Petri
-* A rede de petris está funcional e se encontra na pasta rede de petri
----
+A Rede de Petri representa a lógica de funcionamento da mini-escavadeira, demonstrando seus estados, transições e condições de execução.
 
 ## Situação atual (testes no hardware)
 
