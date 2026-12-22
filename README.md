@@ -27,23 +27,17 @@ O repositório reúne os arquivos de desenvolvimento do projeto, incluindo firmw
 
 ```text
 ├── firmware/
-│   ├── arduino-ide/Escavadeira_ESP32/   # sketch para a Arduino IDE (anticolisão desativada)
-│   ├── platformio/                      # mesmo firmware em PlatformIO, com testes e simulação
-│   │   ├── src/  lib/EscavCore/         # código: controle, cinemática, protocolo
-│   │   ├── test/                        # testes do núcleo (rodam no PC)
-│   │   └── chips/  scenarios/           # chip PCA9685 e cenários para o Wokwi
-│   ├── wokwi-web/                       # arquivos para colar no wokwi.com
-│   ├── bin/escavadeira_esp32.bin        # firmware pronto para gravar (endereço 0x0)
+│   ├── arduino-ide/Escavadeira_ESP32/   # sketch para a Arduino IDE 
 │   └── comandos.txt                     # comandos aceitos pela serial e pelo Bluetooth
 ├── app-android/                         # app de controle (Kotlin + Jetpack Compose)
-│   └── release/Escavadeira.apk          # app pronto para instalar
+│   └── /Escavadeira shareX.apk          # app pronto para instalar
 ├── eletrica/                            # esquema elétrico (PNG, PDF, SVG) e o gerador
 ├── cad/
 │   ├── fusion/  step/  solidcraft/      # modelos 3D
 │   ├── stl_impressao/                   # peças já orientadas para imprimir
 │   ├── stl_montagem/                    # peças na posição de montagem
 │   └── versoes_anteriores/              # versão com MG90S e versão sem fiação
-├── petri/                               # Redes de Petri: P/T (HP SIM), CPN (CPN Tools) e simulação em Python
+├── redes-de-petri/                      # Redes de Petri: CPN (CPN Tools)
 ├── docs/                                # imagens do projeto
 ├── Documentação/                        # Relatório final, manual de montagem e apresentação final 
 ```
